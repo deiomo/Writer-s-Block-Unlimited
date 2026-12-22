@@ -2,9 +2,10 @@
 
 A SillyTavern preset for AI roleplay and story generation. It pairs a set of always-on writing rules with a large menu of toggleable settings so you can dial in exactly the voice, pacing, and tone you want.
 
-# Check out the latest reddit post for news (I'll be too lazy to update the features on this readme lol)
+## Download V5
 
-https://www.reddit.com/r/SillyTavernAI/s/twppm2qCVT
+- [Download the V5 preset JSON](https://github.com/deiomo/Writer-s-Block-Unlimited/raw/refs/heads/main/WBU%20V5%20Github%20%281%29.json)
+- [What’s new in V5 and narrator examples](https://www.reddit.com/r/SillyTavernAI/comments/1yp9jut/preset_writers_block_unlimited_v5_build_your_own/)
 
 ## Table of Contents
 
